@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "766263715089",
+    "firebase_url": "https://spendoo-888-default-rtdb.firebaseio.com",
+    "project_id": "spendoo-888",
+    "storage_bucket": "spendoo-888.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:766263715089:android:fb4eb3ce16049b21d818b0",
+        "android_client_info": {
+          "package_name": "com.example.spendoov2"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "766263715089-7pfid4burqhqhh3tdtl0pa5mtai8klni.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoWTd2tOx-EOcTaezk71lCA_4Ii8jfVPo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "766263715089-7pfid4burqhqhh3tdtl0pa5mtai8klni.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
