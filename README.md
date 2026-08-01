@@ -119,32 +119,6 @@ app/google-services.json
 
 Spendoo uses Firebase Authentication to uniquely identify each user. Every transaction is stored using the authenticated user's UID, ensuring that users can only access their own financial records. This approach maintains data privacy while supporting secure cloud synchronization.
 
-## Screenshots
-
-Application screenshots can be placed in the `screenshots` directory.
-
-```
-screenshots/
-├── splash.png
-├── login.png
-├── signup.png
-├── home.png
-├── add_transaction.png
-└── profile.png
-```
-
-Example:
-
-```markdown
-## Login
-
-![Login](screenshots/login.png)
-
-## Home
-
-![Home](screenshots/home.png)
-```
-
 ## License
 
 This project was developed for academic purposes as part of the Informatics undergraduate program at Universitas Pelita Harapan.
